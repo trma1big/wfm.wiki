@@ -17,8 +17,23 @@ _iv_crypt_ = *******************************<br>
 ### JWT token
 you have/could change with an editor some value on .env in order to manage and secure the app.<br>
 
-ACCESS_TOKEN_SECRET=HERE THE TOKEN SECRET _you have to change it with a sequence of chars_<br>
-ACCESS_TOKEN_LIFE=30m _token lifetime_<br>
-REFRESH_TOKEN_SECRET=HERE THE TOKEN REFRESH SECRET _you have to change it with a sequence of chars_<br>
-REFRESH_TOKEN_LIFE=2h _refresh token lifetime_<br>
+ACCESS_TOKEN_SECRET=HERE THE TOKEN SECRET (_you have to change it with a sequence of chars_)<br>
+ACCESS_TOKEN_LIFE=30m (_token lifetime_)<br>
+REFRESH_TOKEN_SECRET=HERE THE TOKEN REFRESH SECRET (_you have to change it with a sequence of chars_)<br>
+REFRESH_TOKEN_LIFE=2h (_refresh token lifetime_)<br>
 
+### Server startup
+USE_SSL=0 (_use or not SSL, 0 not enabled_)
+CERT= (_cert path to be used if you want to start https site_)
+KEY= ( _cert key path to be used if you want to start https site_)
+PORT = 80 (_change to the port value you wants use_ )
+HOST = 0.0.0.0 (_0.0.0.0 means all ip configured_)
+
+### App path customization
+CONF_FOLDER=./db (_where to save database information - users and workflows json-_ )
+WF_FOLDER=./wf ( _where to upload BPMn files_)
+PATHLOG=./log ( _where to save app log and audit log if enabled_  )
+
+### Audit LOG
+enable or disable Audit log in order to track changes on configurations and status changes.
+AUDIT=0 (_0 disabled 1 Enabled)
