@@ -11,6 +11,7 @@ the status of each fases rappresented in bpmn diagram could be changed using the
 
 no databases needed!! all configuration are saved on json files in order to be portable without problems.
 
-Follow [INSTALL](Install) instruction
+Follow [INSTALL](Install) instruction<br>
 
-Review [WEB UI](WEBUI) Information to have a look on functionality
+Review [WEB UI](WEBUI) to have a look on functionality<br>
+Review [API](API) to have a look on functionality<br>
