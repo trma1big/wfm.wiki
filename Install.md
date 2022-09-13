@@ -36,4 +36,4 @@ PATHLOG=./log ( _where to save app log and audit log if enabled_  )<br>
 
 ### Audit LOG
 enable or disable Audit log in order to track changes on configurations and status changes.<br>
-AUDIT=0 (_0 disabled 1 Enabled)<br>
+AUDIT=0 (_0 disabled 1 Enabled_)<br>
