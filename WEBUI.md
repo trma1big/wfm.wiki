@@ -36,4 +36,4 @@ from this view it's possible to change every single task status
 
 ### Default username
 the default username is _admin_ with password defined during the _node install.js_ process.<br>
-go to [users management interface](/users) for documentation.<br>
+go to [users management interface](users) for documentation.<br>
