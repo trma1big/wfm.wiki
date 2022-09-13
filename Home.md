@@ -10,3 +10,5 @@ typical use case are :
 the status of each fases rappresented in bpmn diagram could be changed using the API or manually using the web interface.
 
 no databases needed!! all configuration are saved on json files in order to be portable without problems.
+
+INSTALL instruction
