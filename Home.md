@@ -13,6 +13,4 @@ no databases needed!! all configuration are saved on json files in order to be p
 
 Follow [INSTALL](Install) instruction
 
-***
-
-Review [WEBUI](WEBUI) Information to have a look on functionality
+Review [WEB UI](WEBUI) Information to have a look on functionality
