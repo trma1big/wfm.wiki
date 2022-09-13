@@ -23,17 +23,17 @@ REFRESH_TOKEN_SECRET=HERE THE TOKEN REFRESH SECRET (_you have to change it with 
 REFRESH_TOKEN_LIFE=2h (_refresh token lifetime_)<br>
 
 ### Server startup
-USE_SSL=0 (_use or not SSL, 0 not enabled_)
-CERT= (_cert path to be used if you want to start https site_)
-KEY= ( _cert key path to be used if you want to start https site_)
-PORT = 80 (_change to the port value you wants use_ )
-HOST = 0.0.0.0 (_0.0.0.0 means all ip configured_)
+USE_SSL=0 (_use or not SSL, 0 not enabled_)<br>
+CERT= (_cert path to be used if you want to start https site_)<br>
+KEY= ( _cert key path to be used if you want to start https site_)<br>
+PORT = 80 (_change to the port value you wants use_ )<br>
+HOST = 0.0.0.0 (_0.0.0.0 means all ip configured_)<br>
 
 ### App path customization
-CONF_FOLDER=./db (_where to save database information - users and workflows json-_ )
-WF_FOLDER=./wf ( _where to upload BPMn files_)
-PATHLOG=./log ( _where to save app log and audit log if enabled_  )
+CONF_FOLDER=./db (_where to save database information - users and workflows json-_ )<br>
+WF_FOLDER=./wf ( _where to upload BPMn files_)<br>
+PATHLOG=./log ( _where to save app log and audit log if enabled_  )<br>
 
 ### Audit LOG
-enable or disable Audit log in order to track changes on configurations and status changes.
-AUDIT=0 (_0 disabled 1 Enabled)
+enable or disable Audit log in order to track changes on configurations and status changes.<br>
+AUDIT=0 (_0 disabled 1 Enabled)<br>
