@@ -1,4 +1,4 @@
-## WEBUI
+## WEB UI
 by default the web interface respond on port 80 ( view .env PORT = 80 HOST = 0.0.0.0 ).
 go to http://localhost.
 
