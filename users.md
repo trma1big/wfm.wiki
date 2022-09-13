@@ -13,3 +13,11 @@ create user with specific role
 4. full admin (_full admin_)
 ![image](https://user-images.githubusercontent.com/44255116/189898768-84007929-0280-4d32-9f23-df1773657f92.png)
 
+## ENTITIES management
+CRUD interface to manage Entity ( a sort of group of users that permit to filter what kind of workflows is visible by users)
+**list**
+![image](https://user-images.githubusercontent.com/44255116/189901024-0796b088-edd4-4d64-b9cf-113edeabac73.png)
+
+**create/edit**
+![image](https://user-images.githubusercontent.com/44255116/189901095-105220c8-7713-4ffe-a326-1c1ba95a2967.png)
+
